@@ -1,0 +1,25 @@
+{
+  "event_date": "2021-07-18",
+  "total_rows": 3,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1609,
+      "checksum_md5": "f17abb829bc49660ded87d16a11b74df"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1652,
+      "checksum_md5": "66e931cc4880d045728bffbbe38f2f3d"
+    },
+    {
+      "file_name": "data_part2.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1389,
+      "checksum_md5": "95aaa3f508b96358135f13299452a097"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:36.237001Z"
+}

@@ -1,0 +1,13 @@
+{
+  "event_date": "2023-11-22",
+  "total_rows": 1,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 2103,
+      "checksum_md5": "9c53474080c60d43f409aea266f5c7be"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:36.604846Z"
+}

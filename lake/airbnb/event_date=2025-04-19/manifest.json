@@ -1,0 +1,85 @@
+{
+  "event_date": "2025-04-19",
+  "total_rows": 26,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3568,
+      "checksum_md5": "7e65a4d837e9a9fd5bea23be0689f028"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2936,
+      "checksum_md5": "17409cc2a092c52a4b7c88ae6b60f524"
+    },
+    {
+      "file_name": "data_part2.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2713,
+      "checksum_md5": "375e58173e80b289e709d1815ff345eb"
+    },
+    {
+      "file_name": "data_part3.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3037,
+      "checksum_md5": "75db27a4eee0e319efa4c93417dbde76"
+    },
+    {
+      "file_name": "data_part4.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 4238,
+      "checksum_md5": "7da1a81c6a8a6fbfb3d27beeda3745e5"
+    },
+    {
+      "file_name": "data_part5.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2588,
+      "checksum_md5": "208ebb133df44b6db5b8aba44ddb4d70"
+    },
+    {
+      "file_name": "data_part6.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3294,
+      "checksum_md5": "a9cbb12cd92c95b54325547a84a8ded9"
+    },
+    {
+      "file_name": "data_part7.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3102,
+      "checksum_md5": "4d5d36cbeed935019edcfff89cdd11c9"
+    },
+    {
+      "file_name": "data_part8.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3661,
+      "checksum_md5": "6d770a062dba5f3402c5c5170356963d"
+    },
+    {
+      "file_name": "data_part9.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3088,
+      "checksum_md5": "c27a0573a007cf23fef0154b482c4db8"
+    },
+    {
+      "file_name": "data_part10.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3328,
+      "checksum_md5": "a6abb215f1b430f84959705cf7234047"
+    },
+    {
+      "file_name": "data_part11.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2617,
+      "checksum_md5": "275685c11ea33e2e9727b4cb37d189b8"
+    },
+    {
+      "file_name": "data_part12.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 4084,
+      "checksum_md5": "a81be558bf3310bdac16f338872c735f"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:37.647930Z"
+}

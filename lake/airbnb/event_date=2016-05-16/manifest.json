@@ -1,0 +1,19 @@
+{
+  "event_date": "2016-05-16",
+  "total_rows": 2,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1624,
+      "checksum_md5": "c936f6ab1b8f7897a6c70cd433eea41e"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1391,
+      "checksum_md5": "25437d7386c947fd523d3ff9206f7e2e"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:35.798845Z"
+}

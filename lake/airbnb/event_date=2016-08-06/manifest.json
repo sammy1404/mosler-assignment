@@ -1,0 +1,25 @@
+{
+  "event_date": "2016-08-06",
+  "total_rows": 3,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1188,
+      "checksum_md5": "680436dca5187a5ce36f4798712c09c1"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1440,
+      "checksum_md5": "1ca51e626d351155f75d29784538cc27"
+    },
+    {
+      "file_name": "data_part2.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 1267,
+      "checksum_md5": "d1d419e839b5538dc88f6201fa5fb8d6"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:35.814766Z"
+}

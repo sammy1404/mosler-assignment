@@ -1,0 +1,79 @@
+{
+  "event_date": "2025-04-12",
+  "total_rows": 24,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2809,
+      "checksum_md5": "4480adf8488f2fec5c22215c7f40f4bb"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2570,
+      "checksum_md5": "6a67f53e1cb397d3087e35a9ac7c51d3"
+    },
+    {
+      "file_name": "data_part2.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2457,
+      "checksum_md5": "ef4679baf257ee0f2afbdf8d9848174f"
+    },
+    {
+      "file_name": "data_part3.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3382,
+      "checksum_md5": "95133e8fa6a7fd9a016a190c3ccd8bcb"
+    },
+    {
+      "file_name": "data_part4.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3052,
+      "checksum_md5": "0d91e85d2cfe3fc89e9073b88ce3f43b"
+    },
+    {
+      "file_name": "data_part5.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3031,
+      "checksum_md5": "13c8c2a4fdd5da49dd420ea271633507"
+    },
+    {
+      "file_name": "data_part6.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2741,
+      "checksum_md5": "a497dae558ffe315553ab4ccf6cb6dc0"
+    },
+    {
+      "file_name": "data_part7.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 3072,
+      "checksum_md5": "ef7fd84f8f5971a079a68b339e1fd118"
+    },
+    {
+      "file_name": "data_part8.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2256,
+      "checksum_md5": "a0e4ef1c43f691b23412a240c18e9a68"
+    },
+    {
+      "file_name": "data_part9.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2568,
+      "checksum_md5": "2c400345195a15e585ea62d032d00346"
+    },
+    {
+      "file_name": "data_part10.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2403,
+      "checksum_md5": "09ca61416a4b6ae1217bac02bb23aa89"
+    },
+    {
+      "file_name": "data_part11.json.gz",
+      "row_count": 2,
+      "file_size_bytes": 2527,
+      "checksum_md5": "58c68283b14937763db57e16ed4f05bd"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:37.617115Z"
+}

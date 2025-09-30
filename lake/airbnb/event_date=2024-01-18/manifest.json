@@ -1,0 +1,19 @@
+{
+  "event_date": "2024-01-18",
+  "total_rows": 2,
+  "parts": [
+    {
+      "file_name": "data_part0.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 2501,
+      "checksum_md5": "ca8e10e67071517030ebf6d626f168ea"
+    },
+    {
+      "file_name": "data_part1.json.gz",
+      "row_count": 1,
+      "file_size_bytes": 2152,
+      "checksum_md5": "e9bfa801acf37ecfdad730a41a57a6a4"
+    }
+  ],
+  "generated_at": "2025-09-30T19:48:36.648238Z"
+}
